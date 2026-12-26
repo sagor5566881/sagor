@@ -1,0 +1,6 @@
+{
+  "name": "এআই সাগর",
+  "description": "ক্রোমবুক ও বড় স্ক্রিনের জন্য আধুনিক মাল্টি-ট্র্যাক ভিডিও এডিটিং স্টুডিও — কীবোর্ড শর্টকাট, ট্রিম, স্প্লিট, ফিল্টার, টেক্সট ওভারলে এবং MP4 এক্সপোর্ট সহ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

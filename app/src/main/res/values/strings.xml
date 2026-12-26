@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">এআই সাগর</string>
+    <string name="tagline">ক্রোমবুক ভিডিও এডিটিং স্টুডিও</string>
+    <string name="action_new_project">নতুন প্রজেক্ট</string>
+    <string name="action_import_media">ভিডিও ইমপোর্ট</string>
+    <string name="action_export">এক্সপোর্ট</string>
+    <string name="action_save">সেভ</string>
+    <string name="action_undo">আনডু</string>
+    <string name="action_redo">রিডু</string>
+    <string name="action_split">স্প্লিট</string>
+    <string name="action_delete">মুছুন</string>
+    <string name="action_duplicate">ডুপ্লিকেট</string>
+    <string name="action_shortcuts">কীবোর্ড শর্টকাট</string>
+    <string name="cd_app_logo">এআই সাগর লোগো</string>
+    <string name="cd_play_pause">প্লে বা পজ</string>
+    <string name="cd_skip_start">শুরুতে যান</string>
+    <string name="cd_skip_end">শেষে যান</string>
+    <string name="cd_step_back">পিছনে যান</string>
+    <string name="cd_step_forward">সামনে যান</string>
+    <string name="cd_mute">মিউট বা আনমিউট</string>
+    <string name="cd_back_home">হোমে ফিরুন</string>
+    <string name="cd_hero_banner">এআই সাগর স্টুডিও ব্যানার</string>
+    <string name="cd_empty_projects">কোনো প্রজেক্ট নেই</string>
+</resources>
